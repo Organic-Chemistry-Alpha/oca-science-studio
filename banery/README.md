@@ -4,7 +4,13 @@ Wybierz grafikę, żeby otworzyć sekcję naukową w jej języku.
 
 Select a banner to open the science section in that language.
 
-[Rotacja po polsku](../oca-science-pl.gif) · [English slideshow](../oca-science-en.gif) · [OCA Science Studio](../README.md)
+**[▶ Uruchom Canvas po polsku](https://organic-chemistry-alpha.github.io/oca-science-studio/)** · **[▶ Launch Canvas in English](https://organic-chemistry-alpha.github.io/oca-science-studio/#en)**
+
+W Canvas możesz zmienić język, zatrzymać animację i wybrać dowolny temat. Najechanie myszą otwiera sekcję naukową. Możesz wyłączyć tę opcję nad banerem.
+
+In Canvas, switch languages, pause the animation or choose any topic. Hovering over the banner opens the science section. You can turn this off above the banner.
+
+[Spis tematów · Topic index](./TEMATY.md) · [OCA Science Studio](../README.md)
 
 ## 01 · Atlas cząsteczek / Molecular atlas
 
@@ -185,4 +191,3 @@ Select a banner to open the science section in that language.
 [![Rodziny związków · Co łączy związki z jednej rodziny?](./oca-30-pl.jpg)](https://organicchemistryalpha.com/sekcja-naukowa/?oca_lang=pl)
 
 [![Chemical families · What do compounds in one family share?](./oca-30-en.jpg)](https://organicchemistryalpha.com/sekcja-naukowa/?oca_lang=en)
-
