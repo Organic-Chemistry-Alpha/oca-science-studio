@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720" role="img" aria-labelledby="name">
+<title id="name">OCA Science Studio</title>
+<defs>
+<linearGradient id="frame" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ffdf91"/><stop offset=".37" stop-color="#6b5b39"/><stop offset=".6" stop-color="#373d3c"/><stop offset="1" stop-color="#ba9350"/></linearGradient>
+<linearGradient id="base" x1="0" y1="0" x2=".82" y2="1"><stop stop-color="#302c19"/><stop offset=".38" stop-color="#151610"/><stop offset=".7" stop-color="#0b1011"/><stop offset="1" stop-color="#201e14"/></linearGradient>
+<radialGradient id="haze"><stop stop-color="#41ac98" stop-opacity=".18"/><stop offset="1" stop-color="#41ac98" stop-opacity="0"/></radialGradient>
+<linearGradient id="au" x1="0" x2=".3" y1=".1" y2="1"><stop stop-color="#b69751"/><stop offset=".42" stop-color="#ffe3a3"/><stop offset=".63" stop-color="#f6c465"/><stop offset="1" stop-color="#ae7d37"/></linearGradient>
+<linearGradient id="ink" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#0c1416"/><stop offset=".85" stop-color="#184441"/><stop offset="1" stop-color="#103533"/></linearGradient>
+<linearGradient id="ink2" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#102c2b"/><stop offset=".6" stop-color="#1b5350"/><stop offset="1" stop-color="#162625"/></linearGradient>
+<radialGradient id="jade" cx=".28" cy=".2" r=".83"><stop stop-color="#f7ffef"/><stop offset=".33" stop-color="#b2f3dd"/><stop offset=".55" stop-color="#64d8c6"/><stop offset="1" stop-color="#1b736e"/></radialGradient>
+<radialGradient id="gold" cx=".32" cy=".25" r=".83"><stop stop-color="#fff9cd"/><stop offset=".32" stop-color="#ffe3a3"/><stop offset=".72" stop-color="#e4aa48"/><stop offset="1" stop-color="#82531f"/></radialGradient>
+<radialGradient id="spark"><stop stop-color="#ffd982" stop-opacity=".85"/><stop offset=".3" stop-color="#f8c56d" stop-opacity=".24"/><stop offset="1" stop-color="#f1ac35" stop-opacity="0"/></radialGradient>
+<g id="flare"><circle r="25" fill="url(#spark)"/><circle r="5" fill="#ffefb5"/></g>
+<g id="cross" fill="none" stroke="#fdd283" stroke-width="2.5" stroke-linecap="round"><path d="M-9 0H9M0 -9V9"/></g>
+<path id="spine" d="M220 411Q268 402 334 436"/>
+<g id="dot"><circle r="13" fill="url(#jade)" stroke="#bce9c7" stroke-width="1"/></g>
+<g id="atom"><circle r="17" fill="url(#gold)" stroke="#f4d18a" stroke-width="1"/></g>
+<g id="tick"><path d="M360 73V86" stroke="#cdb06a" stroke-width="2"/></g>
+</defs>
+<style>
+@keyframes oca-travel{to{transform:rotate(360deg)}}
+@keyframes oca-hover{to{transform:translateY(-13px)}}
+@keyframes oca-bright{from{opacity:.3}to{opacity:.95}}
+@keyframes oca-dash{to{stroke-dashoffset:-176}}
+.oca-orbit{transform-origin:360px 316px;animation:oca-travel 23s linear infinite}
+.oca-hover{animation:oca-hover 4.5s cubic-bezier(.44,.04,.56,.96) infinite alternate}
+.oca-bright{animation:oca-bright 2.8s ease-in-out infinite alternate}
+.oca-dash{animation:oca-dash 14s linear infinite}
+@media (prefers-reduced-motion: reduce){.oca-orbit,.oca-hover,.oca-bright,.oca-dash{animation:none}}
+</style>
+<rect width="720" height="720" rx="51" fill="#0b0e0e"/>
+<rect x="3" y="3" width="714" height="714" rx="49" fill="url(#base)" stroke="url(#frame)" stroke-width="4"/>
+<rect x="19" y="19" width="682" height="682" rx="37" fill="none" stroke="#cba04f" stroke-opacity=".15" stroke-width="1.7"/>
+<circle cx="360" cy="301" r="290" fill="url(#haze)"/>
+<g stroke="#c6a567" fill="none">
+<circle cx="360" cy="316" r="237" opacity=".19" stroke-width="1.7"/>
+<circle cx="360" cy="316" r="218" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="1 10" opacity=".45" class="oca-dash"/>
+<path d="M165 182A237 237 0 0 1 349 79M134 389A237 237 0 0 0 243 522M498 123A237 237 0 0 1 589 257M592 365A237 237 0 0 1 506 503" opacity=".55" stroke-width="3"/>
+</g>
+<g class="oca-orbit">
+<use href="#flare" x="360" y="79"/>
+<use href="#flare" x="559" y="444"/>
+<circle cx="143" cy="411" r="6" fill="url(#jade)"/>
+<use href="#tick" transform="rotate(-59 360 316)"/><use href="#tick" transform="rotate(-61 360 316)"/><use href="#tick" transform="rotate(-63 360 316)"/>
+<use href="#tick" transform="rotate(84 360 316)"/><use href="#tick" transform="rotate(86 360 316)"/><use href="#tick" transform="rotate(88 360 316)"/>
+</g>
+<g opacity=".55"><use href="#cross" x="89" y="262"/><use href="#cross" x="579" y="112"/><use href="#cross" x="112" y="529"/><use href="#cross" x="643" y="419"/></g>
+<g opacity=".6" fill="#dfbf7b"><circle cx="193" cy="82" r="3"/><circle cx="563" cy="539" r="2.8"/><circle cx="642" cy="210" r="3.3"/><circle cx="82" cy="408" r="3"/></g>
+<g class="oca-hover">
+<g stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path stroke="#112321" stroke-width="19" d="M255 220L295 252L295 326L359 363L423 326V252L359 215L295 252M359 215V153M423 252L487 215M487 215L525 238"/>
+<path stroke="#6bcebb" stroke-width="9" d="M255 220L295 252L295 326L359 363L423 326V252L359 215L295 252M359 215V153M423 252L487 215M487 215L525 238"/>
+<path stroke="#dbb776" stroke-width="5.5" d="M310 269V313M358 345L406 317M359 233L406 261"/>
+</g>
+<use href="#atom" x="295" y="252"/><use href="#atom" x="295" y="326"/><use href="#atom" x="359" y="363"/><use href="#atom" x="423" y="326"/><use href="#atom" x="423" y="252"/><use href="#atom" x="359" y="215"/>
+<use href="#dot" x="255" y="220"/><use href="#dot" x="359" y="153"/><use href="#dot" x="487" y="215"/><use href="#dot" x="525" y="238"/>
+</g>
+<g fill="none" stroke-linecap="round" class="oca-bright" stroke="#79d9c6" stroke-width="3">
+<path d="M243 318V362M466 301V350M266 334V375M440 350V377" stroke-dasharray="3 11"/>
+</g>
+<g stroke-linecap="round" stroke-linejoin="round" stroke="url(#au)">
+<path d="M184 382Q260 369 360 433Q460 369 536 382L554 483Q448 466 373 511H347Q272 466 166 483Z" fill="#092224" stroke-width="9"/>
+<path d="M360 424Q292 369 210 361L195 458Q271 452 360 502Z" fill="url(#ink)" stroke-width="7"/>
+<path d="M360 424Q428 369 510 361L525 458Q449 452 360 502Z" fill="url(#ink2)" stroke-width="7"/>
+</g>
+<g stroke="#ffe0a2" stroke-opacity=".72" fill="none" stroke-width="4.3" stroke-linecap="round">
+<path d="M232 389Q274 394 331 428M228 412Q277 415 329 448M224 434Q272 431 308 451"/>
+<path d="M488 389Q446 394 389 428M492 412Q443 415 391 448M496 434Q448 431 412 451"/>
+</g>
+<path d="M360 426V501" stroke="#f9da8e" stroke-width="6"/>
+<g class="oca-bright"><use href="#flare" x="360" y="424"/></g>
+<g fill="#eacb8a"><path d="M117 590H258M462 590H603" stroke="url(#frame)" stroke-width="2" opacity=".57"/><circle cx="273" cy="590" r="3"/><circle cx="447" cy="590" r="3"/></g>
+<text x="364" y="602" fill="#7edcc9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="33" letter-spacing="8">OCA</text>
+<text x="363" y="652" text-anchor="middle" fill="#ffe4ab" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="36" letter-spacing="5">SCIENCE STUDIO</text>
+</svg>

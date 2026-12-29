@@ -1,0 +1,12 @@
+{
+  "version": "1.1.0-rc.1",
+  "precache_version": "8c81766904ea389b7eca31c03ddcb6d50c57d6cc9c5c158dddee6e728d39259f",
+  "precache_files": 2511,
+  "files": 2513,
+  "bytes": 780899981,
+  "unique_card_ids": 36928,
+  "search_index_ids_match": true,
+  "treeSHA256": "ad9c64508ea4699bb60a45c6273b878d7cad946a5e9a702b6b075f78557ed23a",
+  "pwa_matching_files": 2513,
+  "android_matching_files": 2513
+}

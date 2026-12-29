@@ -1,0 +1,105 @@
+{
+  "version": "OCA Science Studio 4.0.0",
+  "node": "v24.24.0",
+  "sha256": {
+    "mol4.js": "0cce9b7acc41dce19b2c361474a7243098a498a49e8503871f8f0326054abd9a",
+    "lab4.js": "cc3db9554134ebfad81e07f459f6bbe54f34e34cba410910bf3127e43ceaa6fb"
+  },
+  "passed": 16,
+  "total": 16,
+  "results": [
+    {
+      "id": "G01",
+      "name": "GEO-01 • H₂O i CO₂, 3D i rzut XY, trzy ustawienia",
+      "ok": true,
+      "value": {
+        "checks": 12,
+        "maxAbsErrorDeg": 4.689582056016661e-13
+      }
+    },
+    {
+      "id": "G02",
+      "name": "Stałość kąta w 3D co jeden stopień obrotu",
+      "ok": true,
+      "value": {
+        "checks": 361,
+        "maxAbsErrorDeg": 1.4210854715202004e-14
+      }
+    },
+    {
+      "id": "G03",
+      "name": "XYZ • syntetyczny odcinek o długości 5 Å",
+      "ok": true,
+      "value": 5
+    },
+    {
+      "id": "G04",
+      "name": "XYZ • odrzucenie nałożonych punktów",
+      "ok": true
+    },
+    {
+      "id": "G05",
+      "name": "XYZ • odrzucenie uciętego pliku",
+      "ok": true
+    },
+    {
+      "id": "Q01",
+      "name": "Trzy składnie syntetycznych wierszy energii",
+      "ok": true,
+      "value": 3
+    },
+    {
+      "id": "Q02",
+      "name": "Odrzucenie dziennika bez wiersza energii",
+      "ok": true
+    },
+    {
+      "id": "Q03",
+      "name": "Granica parsera • odczyt liczby przy przerwanym obliczeniu",
+      "ok": true,
+      "value": "Wiersz daje liczbę. Zbieżność pozostaje niepotwierdzona. Potrzebny oddzielny walidator."
+    },
+    {
+      "id": "X01",
+      "name": "Polski CSV • jeden pik i pole 1,4",
+      "ok": true,
+      "value": 1.4
+    },
+    {
+      "id": "X02",
+      "name": "Po odjęciu linii bazowej pole 1,0",
+      "ok": true,
+      "value": 0.9999999999999999
+    },
+    {
+      "id": "X03",
+      "name": "Odwrócona oś w TSV • po uporządkowaniu to samo pole",
+      "ok": true
+    },
+    {
+      "id": "X04",
+      "name": "Odrzucenie powtórzonej współrzędnej X",
+      "ok": true
+    },
+    {
+      "id": "X05",
+      "name": "JCAMP-DX • brak całki dla listy pików",
+      "ok": true
+    },
+    {
+      "id": "X06",
+      "name": "JCAMP-DX • kontrola deklarowanej liczby punktów",
+      "ok": true
+    },
+    {
+      "id": "M01",
+      "name": "Regresja • stały sygnał, dwa podziały danych",
+      "ok": true
+    },
+    {
+      "id": "M02",
+      "name": "Blokada ekstrapolacji",
+      "ok": true
+    }
+  ]
+}
