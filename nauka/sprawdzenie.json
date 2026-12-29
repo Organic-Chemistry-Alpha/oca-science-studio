@@ -1,0 +1,94 @@
+{
+  "zakres": "Lokalne przypadki syntetyczne. Bez połączenia ze Studio i bez walidacji danych produkcyjnych.",
+  "liczba_ukonczonych_przykladow": 9,
+  "wyniki": {
+    "czasteczka": {
+      "liczba_katow_sprawdzonych_po_obrocie": 24,
+      "maksymalny_blad_stopnie_zaokraglony": 0.0
+    },
+    "energia": {
+      "stany": [
+        "zbieżne",
+        "nieukończone lub niezbieżne",
+        "brak danych",
+        "nieukończone lub niezbieżne"
+      ],
+      "przyklad_dotyczy": "pełnej optymalizacji kwantowochemicznej z SCF"
+    },
+    "geometria": {
+      "odleglosc_A": "1.6708",
+      "po_zaokragleniu_pozycji_A": "1.670",
+      "zniknely": [
+        "A"
+      ],
+      "dodano": [
+        "D"
+      ]
+    },
+    "atlas": {
+      "liczba_punktow_fantomu": 5,
+      "punkty_RAS_mm": [
+        [
+          10,
+          20,
+          -5
+        ],
+        [
+          8,
+          23,
+          -2
+        ],
+        [
+          -6,
+          22,
+          1
+        ],
+        [
+          8,
+          20,
+          4
+        ],
+        [
+          6,
+          22,
+          -2
+        ]
+      ]
+    },
+    "neuron": {
+      "odstep_w_jednostkach_tau": [
+        0.2,
+        1.0
+      ],
+      "przed_resetem": [
+        1.091238,
+        0.820728
+      ],
+      "odstep_graniczny_tau": 0.405465
+    },
+    "receptory": {
+      "pytanie_o_funkcje_przy_samym_PET": "brak bezpośredniego pomiaru odpowiedzi",
+      "liczba_warstw": 4
+    },
+    "pomiary": {
+      "stany_zakresu_osci": [
+        "dostępne",
+        "brak pełnego zakresu",
+        "inna faza"
+      ],
+      "jednostka": "cm⁻¹"
+    },
+    "ml": {
+      "mediana_treningowa_K": 325,
+      "MAE_odniesienia_K": 20,
+      "zewnetrzny_test_wykonany": false
+    },
+    "publikacje": {
+      "syntetyczne_stany_rekordu": [
+        "do oceny",
+        "częściowe poparcie",
+        "wycofana, sprawdź zależne tezy"
+      ]
+    }
+  }
+}
