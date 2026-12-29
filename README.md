@@ -1,5 +1,23 @@
 # OCA Science Studio
 
+<a href="docs/integrations/Guide.md"><img align="right" width="158" src="docs/integrations/connect.svg" alt="WordPress + Forum"></a>
+
+## WordPress + Forum · 1.2.0 RC1
+
+[**Pobierz / Download**](https://github.com/Organic-Chemistry-Alpha/oca-science-studio/releases/tag/v1.2.0-rc.1) · [Pierwsza instalacja / Setup](docs/integrations/Guide.md) · [Testy / QA](docs/integrations/Tests.md) · [Licencje / Licences](LICENSE.md)
+
+**PL** • Otwórz tę samą kartę na stronie kursu i w dyskusji. Wypróbuj **REG-5635** i pobierz cytowanie JSON. Obie integracje wykorzystują pełny katalog 36 928 kart z 1.1 RC1. Wydanie do testów. [WordPress](https://github.com/Organic-Chemistry-Alpha/oca-science-studio/releases/download/v1.2.0-rc.1/OCA-Science-WordPress.zip) · [Fora](https://github.com/Organic-Chemistry-Alpha/oca-science-studio/releases/download/v1.2.0-rc.1/OCA-Science-Forums.zip) · [Komplet z danymi](https://github.com/Organic-Chemistry-Alpha/oca-science-studio/releases/download/v1.2.0-rc.1/OCA-Science-Web-Full.zip)
+
+Aktywnie rozwijam sekcję naukową we własnym zakresie dla [27 dziedzin](docs/integrations/Partners.md). **Szukam inwestorów** do rozwoju nowej sekcji i narzędzi informatycznych dla nauki. Ich wsparcie przyspieszyłoby moją pracę i rozwój nauki. [Kontakt](https://patronite.pl/wiadomosci/utworz/1191253) · [Wycena wszystkich pakietów i wdrożeń w Polsce, Niemczech i USA](docs/integrations/Wycena-PL.md)
+
+**EN** • Open the same record in a course and in a discussion. Try **REG-5635** and export its JSON citation. Both integrations use all 36,928 records from 1.1 RC1. This is a release candidate. [WordPress](https://github.com/Organic-Chemistry-Alpha/oca-science-studio/releases/download/v1.2.0-rc.1/OCA-Science-WordPress.zip) · [Forums](https://github.com/Organic-Chemistry-Alpha/oca-science-studio/releases/download/v1.2.0-rc.1/OCA-Science-Forums.zip) · [Complete kit with data](https://github.com/Organic-Chemistry-Alpha/oca-science-studio/releases/download/v1.2.0-rc.1/OCA-Science-Web-Full.zip)
+
+I am actively developing this science section independently for [27 fields](docs/integrations/Partners.md). **I am seeking investors** to develop the new section and computing tools for science. Their support would accelerate my work and help advance science. [Contact](https://patronite.pl/wiadomosci/utworz/1191253) · [Cost of all packages and deployments in Poland, Germany and the US](docs/integrations/Estimate-EN.md)
+
+<br clear="all">
+
+## Aplikacje i atlasy / Applications and atlases
+
 <a href="docs/rc1/Studio.md"><img align="right" width="170" src="docs/rc1/oca-science-studio.svg" alt="OCA Science Studio • 1.1.0 RC1"></a>
 
 **1.1.0 RC1  ·  36 928 kart / 36,928 cards  ·  PL + EN**

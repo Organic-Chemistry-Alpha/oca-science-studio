@@ -1,5 +1,23 @@
 # OCA Science Studio · Licencje / Licences
 
+## WordPress i fora / WordPress and forums • 1.2.0-rc.1
+
+**PL** • Naukowcy, nauczyciele, inżynierowie, specjaliści, studenci, uczelnie, firmy, sponsorzy i Patroni mają takie same prawa do autorskiego kodu integracji. Można go używać bez opłat, także zawodowo i komercyjnie. Kod wtyczki WordPress, adapterów, rozszerzeń, narzędzi instalacyjnych, kafelka i dodatków do osadzania OCA 1.2 udostępniamy na **GPL-3.0-or-later**. Przekazując kod dalej, zachowaj informacje o autorach i licencji, oznacz zmiany i zapewnij kod źródłowy zgodnie z GPL. Nowe teksty dokumentacji OCA, wycena i opis wydania są na **CC BY 4.0**. Podaj Organic Chemistry Alpha, tytuł, wersję, link do materiału, link do licencji i wprowadzone zmiany.
+
+W zakresie praw Organic Chemistry Alpha do własnego opracowania katalogu udzielamy niewyłącznej, bezpłatnej zgody na instalację i wyświetlanie kart w witrynie lub forum do celów dydaktycznych, badawczych i zawodowych, również publicznie, z zachowaniem źródeł i informacji o autorach. Atlasy udostępniaj przez oficjalne linki. Dane zewnętrzne, cytowane prace, filmy, biblioteki, grafiki i wcześniejsze komponenty zachowują własne warunki. Przed rozpowszechnianiem zweryfikuj prawa do nich. Nie udzielamy dodatkowej zgody na sprzedaż kompilacji, przeniesienie praw do marek ani wykorzystanie cudzych treści. Nie ograniczamy praw z osobnych licencji i przepisów.
+
+Sponsorów i Patronów wymieniamy za ich zgodą. Finansowanie nie daje autorstwa, udziałów, wyłączności ani kontroli nad wynikami. Powiązania należy ujawniać, a umowy inwestycyjne uzgadniać oddzielnie. Oprogramowanie dostarczamy bez gwarancji w zakresie dopuszczonym prawem. Wyniki naukowe wymagają weryfikacji.
+
+**EN** • Scientists, educators, engineers, specialists, students, universities, businesses, sponsors and Patrons have equal rights to the original integration code. Professional and commercial use are permitted free of charge. Original OCA 1.2 WordPress plugin, adapter, extension, installer, tile and embed code is licensed under **GPL-3.0-or-later**. When distributing it, retain notices, identify changes and provide corresponding source in accordance with the GPL. New OCA documentation, cost estimates and release text are under **CC BY 4.0**. Credit Organic Chemistry Alpha, give the title and version, link to the work and licence, and describe changes.
+
+For the rights Organic Chemistry Alpha controls in its original compilation, we grant non-exclusive, royalty-free permission to install and display the cards on a website or forum, including publicly, for education, research and professional work, retaining sources and credits. Link to the official editions of the atlases. Third-party data, papers, media, libraries, illustrations and earlier components keep their own terms. Check redistribution rights before publishing. No additional permission is granted to sell the compilation, transfer trademarks or reuse third-party material. Statutory and separately licensed rights are unaffected.
+
+Sponsors and Patrons may opt into acknowledgements. Funding confers no authorship, equity, exclusive rights or control of findings. Disclose financial ties and agree any investment terms separately. Software is provided without warranty to the extent allowed by law. Scientific findings require verification.
+
+[GNU GPL 3.0](LICENSES/GPL-3.0.txt) · [Creative Commons BY 4.0](LICENSES/CC-BY-4.0.txt) · [Organic Chemistry Alpha](https://github.com/Organic-Chemistry-Alpha/oca-science-studio)
+
+---
+
 **Organic Chemistry Alpha • 1.1.0-rc.1 • 29.12.2026**
 
 ## Polski
