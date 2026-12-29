@@ -1,2 +1,53 @@
-# oca-science-studio
-OCA Science Studio · Otwarta próba. Interaktywne modele cząsteczek, lekcje, filmy PL/EN/DE i odtwarzalne obliczenia. Molecular geometry, classroom activities and reproducible science.
+# OCA Science Studio
+
+**[Otwórz Otwartą próbę](https://organicchemistryalpha.com/oca-otwarta-proba/)** · [Druga witryna](https://lidocaineshop.com/oca-otwarta-proba/) · [Wersja offline](https://organicchemistryalpha.com/oca-otwarta-proba/?pobierz=html) · [Przewodnik PDF](https://organicchemistryalpha.com/oca-otwarta-proba/?pobierz=pdf)
+
+**Na ekranie widać trzy atomy w jednej linii. Czy taki obraz wystarczy, żeby rozpoznać kształt cząsteczki?**
+
+[Obejrzyj wodę](https://organicchemistryalpha.com/oca-science-films/?l=pl#01) i [dwutlenek węgla](https://organicchemistryalpha.com/oca-science-films/?l=pl#02). W 32 sekundy zobaczysz, dlaczego warto zmienić punkt widzenia. Następnie wybierz własną drogę.
+
+| Chcę… | Od czego zacząć | Rezultat |
+|---|---|---|
+| Obejrzeć demonstrację | [Pobierz plik index.html](./index.html) i otwórz go w przeglądarce | Przećwiczysz odczytywanie modeli |
+| Poprowadzić lekcję | [Scenariusz na 15 minut](docs/lekcja.md) | Dwa rysunki, tabela i jedno uzasadnienie |
+| Sprawdzić liczby | [Protokół GEO-01](replication/README.md) | Wynik do porównania w pliku JSON |
+| Pomóc w rozwoju | [Zgłoś uwagę](CONTRIBUTING.md) lub [obserwuj projekt na Patronite](https://patronite.pl/oca-science-studio) | Możesz wnieść poprawkę lub zgłosić problem bez wpłaty |
+
+Ten pakiet ma numer **0.1.0**. To wydanie pilotażowe materiałów, z własną numeracją niezależną od wersji aplikacji Studio. Obejmuje trzy doświadczenia, dziewięć interaktywnych ćwiczeń i testy numeryczne. Wersja online atlasu działa na dwóch stronach. Do obliczeń GEO-01 nie potrzeba internetu.
+
+## Wypróbuj w przeglądarce
+
+[Perspektywa](https://organicchemistryalpha.com/oca-otwarta-proba/#GEO-01/45) · [Izomery](https://organicchemistryalpha.com/oca-otwarta-proba/#IZO-02/12) · [Precyzja](https://organicchemistryalpha.com/oca-otwarta-proba/#DOK-03/3) · [Lekcja bez odsyłaczy handlowych](https://organicchemistryalpha.com/oca-otwarta-proba/#GEO-01/0/lekcja)
+
+### Dziewięć ćwiczeń
+
+[Kąt po obrocie](https://organicchemistryalpha.com/oca-otwarta-proba/#LAB-01) · [Zbieżność obliczeń](https://organicchemistryalpha.com/oca-otwarta-proba/#LAB-02) · [Zmiana listy ostrzeżeń](https://organicchemistryalpha.com/oca-otwarta-proba/#LAB-03) · [Trzy przekroje](https://organicchemistryalpha.com/oca-otwarta-proba/#LAB-04) · [Dwa bodźce](https://organicchemistryalpha.com/oca-otwarta-proba/#LAB-05) · [Wnioskowanie z PET](https://organicchemistryalpha.com/oca-otwarta-proba/#LAB-06) · [Zakres widma](https://organicchemistryalpha.com/oca-otwarta-proba/#LAB-07) · [Podział zbioru ML](https://organicchemistryalpha.com/oca-otwarta-proba/#LAB-08) · [Twierdzenie i źródło](https://organicchemistryalpha.com/oca-otwarta-proba/#LAB-09)
+
+To przykłady dydaktyczne. Zobacz [metody i ograniczenia](nauka/metody.md), [kod kontroli](nauka/kontrola.py) oraz [wyniki na danych przykładowych](nauka/sprawdzenie.json). Pytania przyjmujemy w [Discussions](https://github.com/Organic-Chemistry-Alpha/oca-science-studio/discussions), a błędy i replikacje w [Issues](https://github.com/Organic-Chemistry-Alpha/oca-science-studio/issues/new/choose). [Zobacz wydania](https://github.com/Organic-Chemistry-Alpha/oca-science-studio/releases).
+
+## Powrót do tego samego widoku
+
+W przeglądarce dołącz na końcu adresu lokalnego pliku fragment z numerem próby i ustawieniem. Na przykład `index.html#GEO-01/45` otwiera widok po obrocie o 45°, `#IZO-02/12` pokazuje izomery, a `#DOK-03/3` ustawia trzy miejsca po przecinku. Dopisek `/lekcja`, np. `#GEO-01/0/lekcja`, ukrywa sekcje zewnętrzne. Pole `odtworz` w wyeksportowanym JSON zawiera odpowiedni fragment. Podczas dzielenia się wynikiem podaj wersję demonstracji. Numer i ustawienie nie zawierają odpowiedzi użytkownika.
+
+## Co czeka na Ciebie w projekcie
+
+| Sekcja | Materiały i zastosowanie |
+|---|---|
+| Live Demo · demonstracja | [Pokaz lokalny](./index.html) i [galeria online](https://organicchemistryalpha.com/oca-science-films/?l=pl). GitHub może wyświetlić kod HTML, wtedy pobierz surowy plik. |
+| Molecular Atlas · modele | Karta wody REG-5635 na [OCA](https://organicchemistryalpha.com/sekcja-naukowa/?oca_lang=pl#REG-5635) i [LIDO](https://lidocaineshop.com/sekcja-naukowa/?oca_lang=pl#REG-5635). Porównaj połączenia 2D, kształt 3D i przybliżony potencjał MEP. |
+| Education · lekcje | [Ćwiczenie w parach i oddzielny klucz](docs/lekcja.md) dla prowadzących. |
+| Research · badania | [Pytanie, metoda i granice wnioskowania](docs/badania.md). |
+| Replication · odtwarzanie | [Zestaw GEO-01](replication/README.md), dane wejściowe, program, wartości oczekiwane i testy. |
+| Videos · filmy | [30 pytań i 90 odsyłaczy](docs/filmy.md) do odcinków w trzech językach. |
+| Publications · źródła | [Źródła do ćwiczenia](docs/badania.md) i [dane do cytowania](CITATION.cff). |
+| Roadmap · plan | [Trzy etapy pilotażu i warunki przejścia dalej](docs/plan.md). |
+| Benchmark · próby | [Protokół testu kart](docs/testy.md), [wyniki do porównania](replication/reference.json) i [testy algorytmu](tests/test_geometry.py). |
+| Contributors · współpraca | [Zasady zgłoszeń](CONTRIBUTING.md), w tym rozbieżnych wyników i uwag dotyczących dostępności. |
+| Funding · finansowanie | [Patronite](https://patronite.pl/oca-science-studio) i [sposób raportowania efektów](docs/plan.md). Wsparcie jest dobrowolne. |
+| Releases · wydania | [Zakres wydania i procedura sprawdzenia](docs/wydania.md). |
+
+## Jak czytać wyniki
+
+Rodzaj źródła oraz stopień przybliżenia to dwie odrębne cechy. Na przykład w GEO-01 punkty są poglądowe, a kąty oblicza skrypt. Na stronie REG-5635 mapa potencjału z ładunków Gasteigera jest przybliżeniem. Nie porównuj kolorów map bez kontroli skali i metody.
+
+[Zasady wykorzystania materiałów](docs/prawa.md) · [Otwarty wpis premierowy](https://patronite.pl/post/109057/30-czasteczek-30-pytan-obejrzyj-nowa-serie-oca-science-studio)

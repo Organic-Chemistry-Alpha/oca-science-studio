@@ -1,0 +1,14 @@
+cff-version: "1.2.0"
+message: "Cytując to oprogramowanie, podaj autora zbiorowego, tytuł i numer użytej wersji."
+type: software
+authors:
+  - name: "ORGANIC CHEMISTRY ALPHA"
+title: "OCA Science Studio — materiały dydaktyczne i test geometrii molekularnej"
+version: "0.1.0"
+url: "https://organicchemistryalpha.com/sekcja-naukowa/"
+keywords:
+  - chemia
+  - geometria molekularna
+  - edukacja
+  - odtwarzalność
+repository-code: "https://github.com/Organic-Chemistry-Alpha/oca-science-studio"
