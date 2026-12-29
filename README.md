@@ -1,5 +1,10 @@
 # OCA Science Studio
 
+<p align="center">
+  <a href="https://organicchemistryalpha.com/sekcja-naukowa/?oca_lang=pl" title="Otwórz sekcję naukową OCA po polsku"><img src="./oca-science-pl.gif" width="100%" alt="Sekcja naukowa OCA po polsku – zobacz atlas, modele i pracownie"></a>
+  <a href="https://organicchemistryalpha.com/sekcja-naukowa/?oca_lang=en" title="Open the OCA science section in English"><img src="./oca-science-en.gif" width="100%" alt="OCA science section in English – explore the atlas, models and interactive labs"></a>
+</p>
+
 **[Otwórz Otwartą próbę](https://organicchemistryalpha.com/oca-otwarta-proba/)** · [Druga witryna](https://lidocaineshop.com/oca-otwarta-proba/) · [Wersja offline](https://organicchemistryalpha.com/oca-otwarta-proba/?pobierz=html) · [Przewodnik PDF](https://organicchemistryalpha.com/oca-otwarta-proba/?pobierz=pdf)
 
 **Na ekranie widać trzy atomy w jednej linii. Czy taki obraz wystarczy, żeby rozpoznać kształt cząsteczki?**
