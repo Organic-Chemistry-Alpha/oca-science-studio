@@ -1,14 +1,9 @@
-# Zakres materiałów i decyzje licencyjne
+# Warunki wykorzystania / Terms of use
 
-Ten pakiet nie zawiera deklaracji licencji dla całego projektu. Widoczność w publicznym serwisie i informacja o sposobie cytowania nie określają samodzielnie warunków dalszego wykorzystania.
+[Polski i English • licencje OCA Science Studio](../LICENSE.md)
 
-| Kategoria | Co sprawdzić przed szerszym udostępnieniem |
-|---|---|
-| Kod demonstracji i obliczeń | Autorstwo, elementy pochodzące z innych projektów oraz zakres proponowanej licencji kodu |
-| Scenariusze, teksty i ilustracje | Warunki wykorzystania na zajęciach, adaptacji i tłumaczenia |
-| Dane przykładowe | Sposób utworzenia współrzędnych i źródła wartości odniesienia |
-| Materiały zewnętrzne | Warunki dostawcy. Domyślną formą odniesienia w tym pakiecie jest odsyłacz do źródła |
+**PL** • Wydanie offline 1.1.0 RC1 wprowadza odrębne warunki dla narzędzi, opisów, katalogu i atlasów. Wcześniejszy pilot Canvas, materiały innych autorów, ich znaki i zewnętrzne źródła zachowują własne warunki. Podawaj autora, wersję, identyfikator karty, metodę i źródła. Nie publikuj danych prywatnych w zgłoszeniach.
 
-Właściciel projektu może opisać decyzje w osobnych plikach dla poszczególnych kategorii. Zapisuj wersję i zakres decyzji. Kopie artykułów, treści prywatne oraz dane osób wspierających są poza zakresem pakietu.
+**EN** • Offline release 1.1.0 RC1 separates the terms for tools, documentation, catalogue and atlases. The earlier Canvas pilot, third-party materials, marks and external sources retain their respective terms. Cite author, version, card ID, method and sources. Keep personal information out of public reports.
 
-[Przewodnik GitHub po licencjach](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository) · [Współpraca](../CONTRIBUTING.md)
+[Współpraca / Contributing](../CONTRIBUTING.md)
