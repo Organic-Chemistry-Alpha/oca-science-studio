@@ -1,5 +1,45 @@
 # OCA Science Studio
 
+<a href="docs/rc1/Studio.md"><img align="right" width="170" src="docs/rc1/oca-science-studio.svg" alt="OCA Science Studio • 1.1.0 RC1"></a>
+
+**1.1.0 RC1  ·  36 928 kart / 36,928 cards  ·  PL + EN**
+
+[**Pakiety / Releases**](https://github.com/Organic-Chemistry-Alpha/oca-science-studio/releases)　[Instrukcja / Guide](docs/rc1/Studio.md)　[Licencje / Licences](LICENSE.md)
+
+**PL** • Wyszukaj kartę, porównaj 2D, 3D i MEP tam, gdzie jest dostępna geometria, i zapisz próbę w dzienniku. RC1 dodaje kolejne strony wyników, lokalną półkę PDF, kontrolę plików SHA-256 i dziennik PL/EN. Instalatory są przeznaczone do testów. Podpisy wydawcy, testy urządzeń i pełna weryfikacja DFT pozostają otwarte.
+
+**EN** • Find a card, compare 2D, 3D and MEP where geometry is available and record a trial in the journal. RC1 adds paginated results, local PDF storage, SHA-256 checks and a bilingual journal. These are test builds. Publisher signing, device testing and full DFT validation are pending.
+
+[Windows · macOS · Linux · Android · iOS PWA · Kiwix](docs/rc1/Studio.md)　[Kontrola danych / Data checks](docs/rc1/cards.json)
+
+<br clear="all">
+
+[![Biblioteka naukowa • Science library • PL EN DE](docs/rc1/atlases.svg)](docs/rc1/Atlasy.md)
+
+| Atlas | Czytaj / Read | Szukaj / Search | Podgląd / Preview | Pełny PDF / Full PDF |
+|---|---|---|---|---|
+| **PL** · Atlas substancji chemicznych | [Online](https://organicchemistryalpha.com/sekcja-naukowa/?oca_atlas_reader=pl) | [Szukaj / Search](https://organicchemistryalpha.com/sekcja-naukowa/?oca_atlas_reader=pl&search=1) | [PDF](https://organicchemistryalpha.com/wp-content/plugins/oca-atlas-books/preview-pl.pdf) | [↓ 505 MB](https://organicchemistryalpha.com/wp-content/uploads/oca-atlas-20261228/OCA-Atlas-36928-PL.pdf) |
+| **EN** · Atlas of Chemical Substances | [Online](https://organicchemistryalpha.com/sekcja-naukowa/?oca_atlas_reader=en) | [Szukaj / Search](https://organicchemistryalpha.com/sekcja-naukowa/?oca_atlas_reader=en&search=1) | [PDF](https://organicchemistryalpha.com/wp-content/plugins/oca-atlas-books/preview-en.pdf) | [↓ 503 MB](https://organicchemistryalpha.com/wp-content/uploads/oca-atlas-20261228/OCA-Atlas-36928-EN.pdf) |
+| **DE** · Atlas der chemischen Stoffe | [Online](https://organicchemistryalpha.com/sekcja-naukowa/?oca_atlas_reader=de) | [Szukaj / Search](https://organicchemistryalpha.com/sekcja-naukowa/?oca_atlas_reader=de&search=1) | [PDF](https://organicchemistryalpha.com/wp-content/plugins/oca-atlas-books/preview-de.pdf) | [↓ 501 MB](https://organicchemistryalpha.com/wp-content/uploads/oca-atlas-20261228/OCA-Atlas-36928-DE.pdf) |
+
+[Jak zapisać książki offline / Save the books offline · SHA-256](docs/rc1/Atlasy.md)
+
+## Szukam inwestorów / Seeking investors
+
+Szukam inwestorów, laboratoriów i partnerów technologicznych do rozwoju nowej sekcji naukowej OCA oraz oprogramowania dla 27 dziedzin nauki. Pierwsze cele to testy na urządzeniach, lepsza identyfikowalność modeli i niezależna weryfikacja wyników.
+
+I am seeking investors, laboratories and technology partners to develop a new OCA science section and software for 27 fields. Initial milestones include real-device tests, better model traceability and independent verification of results.
+
+[**27 dziedzin i współpraca / 27 fields and partnerships**](docs/rc1/Partners.md) · [Kontakt / Contact](https://patronite.pl/wiadomosci/utworz/1191253) · [Patronite](https://patronite.pl/oca-science-studio)
+
+[Wycena odtworzenia PL](docs/rc1/Wycena-PL.md) · [Replacement cost EN](docs/rc1/Estimate-EN.md) · [Kalkulator / Calculator](docs/rc1/OCA-Costs.html)
+
+[OCA](https://organicchemistryalpha.com/produkt/oca-science-studio-1-1-0-rc1-2d-3d-mep-pdf/) · [Lido](https://lidocaineshop.com/produkt/oca-science-studio-1-1-0-rc1-2d-3d-mep-pdf/)
+
+---
+
+## Canvas • pilotaż edukacyjny / educational pilot 0.1.0
+
 **[▶ Uruchom Canvas po polsku](https://organic-chemistry-alpha.github.io/oca-science-studio/)** · **[▶ Launch Canvas in English](https://organic-chemistry-alpha.github.io/oca-science-studio/#en)**
 
 <p align="center">
