@@ -1,0 +1,40 @@
+name: "Lekcja, dostępność lub tłumaczenie"
+description: "Zaproponuj zmianę w treści lekcji, filmie, napisach albo ćwiczeniu."
+title: "[Edukacja] "
+body:
+  - type: markdown
+    attributes:
+      value: "Opisz obserwację zbiorczo. Pomiń dane uczniów i nazwy placówek. Zgłoszenie jest publiczne."
+  - type: dropdown
+    id: temat
+    attributes:
+      label: "Rodzaj uwagi"
+      options:
+        - "Korekta naukowa"
+        - "Tłumaczenie lub napisy"
+        - "Dostępność"
+        - "Propozycja ćwiczenia"
+        - "Informacja po lekcji"
+    validations:
+      required: true
+  - type: input
+    id: material
+    attributes:
+      label: "Język i materiał lub proponowany temat"
+      placeholder: "PL, odcinek 01, szósta sekunda"
+    validations:
+      required: true
+  - type: textarea
+    id: obserwacja
+    attributes:
+      label: "Co jest trudne dla odbiorcy?"
+      description: "Opisz zadanie i przeszkodę. Jeśli to pomysł na nową lekcję, podaj jej cel."
+    validations:
+      required: true
+  - type: textarea
+    id: zmiana
+    attributes:
+      label: "Proponowana zmiana i sposób jej sprawdzenia"
+      description: "Dla korekty naukowej wskaż publikację i fragment, z którego wynika poprawka."
+    validations:
+      required: true

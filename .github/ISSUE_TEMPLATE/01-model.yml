@@ -1,0 +1,53 @@
+name: "Błąd modelu lub odnośnika"
+description: "Zgłoś błąd karty, odtwarzacza, wyświetlania danych lub otwarcia modelu."
+title: "[Model] "
+body:
+  - type: markdown
+    attributes:
+      value: "To zgłoszenie będzie publiczne. Usuń dane osobowe, identyfikatory sesji i poufne parametry z adresu strony."
+  - type: dropdown
+    id: miejsce
+    attributes:
+      label: "Miejsce wystąpienia błędu"
+      options:
+        - "Atlas OCA"
+        - "Atlas LIDO"
+        - "Oba atlasy"
+        - "Galeria filmów"
+        - "Otwarta próba online"
+        - "Demo lokalne"
+    validations:
+      required: true
+  - type: input
+    id: karta
+    attributes:
+      label: "Identyfikator karty lub filmu i język"
+      placeholder: "REG-5635, PL"
+    validations:
+      required: true
+  - type: input
+    id: adres
+    attributes:
+      label: "Publiczny adres strony lub wersja pakietu"
+    validations:
+      required: true
+  - type: input
+    id: platforma
+    attributes:
+      label: "Urządzenie, wersja systemu i przeglądarka"
+    validations:
+      required: true
+  - type: textarea
+    id: kroki
+    attributes:
+      label: "Jak odtworzyć problem?"
+      description: "Opisz pierwsze otwarcie i efekt odświeżenia. Podaj liczbę nieudanych prób i wszystkich prób."
+    validations:
+      required: true
+  - type: textarea
+    id: porownanie
+    attributes:
+      label: "Oczekiwane i zaobserwowane zachowanie"
+      description: "Podaj komunikat błędu. Przy rozbieżności merytorycznej dołącz źródło, metodę i jednostki."
+    validations:
+      required: true

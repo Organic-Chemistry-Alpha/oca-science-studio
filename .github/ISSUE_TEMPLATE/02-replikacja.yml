@@ -1,0 +1,56 @@
+name: "Wynik niezależnej próby"
+description: "Udokumentuj zgodny, odmienny lub nierozstrzygnięty wynik."
+title: "[Replikacja] "
+body:
+  - type: markdown
+    attributes:
+      value: "Nie publikuj danych prywatnych ani materiałów, do których nie masz praw. Wskaż publiczne pliki wejściowe lub ich wersje."
+  - type: dropdown
+    id: sposob
+    attributes:
+      label: "Jak uzyskano wynik?"
+      options:
+        - "Ponownie wykonano dostarczony skrypt"
+        - "Zastosowano niezależną implementację na tych samych danych"
+        - "Użyto odrębnego zestawu danych"
+        - "Inny sposób opisany poniżej"
+    validations:
+      required: true
+  - type: input
+    id: wersja
+    attributes:
+      label: "Identyfikator zadania i wersja lub identyfikator zmiany"
+      placeholder: "GEO-01, 0.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: srodowisko
+    attributes:
+      label: "Dane, narzędzia i kroki wykonania"
+      description: "Podaj wersje, publiczne źródło danych i parametry, w tym kierunek rzutu oraz precyzję obliczeń."
+    validations:
+      required: true
+  - type: textarea
+    id: kryterium
+    attributes:
+      label: "Wartość odniesienia i ustalona wcześniej tolerancja"
+      description: "Wskaż jednostki i źródło kryterium zgodności."
+    validations:
+      required: true
+  - type: textarea
+    id: wynik
+    attributes:
+      label: "Wynik, różnica i ograniczenia"
+      description: "Podaj liczby z jednostkami lub miejsce, w którym wykonanie stało się niemożliwe."
+    validations:
+      required: true
+  - type: dropdown
+    id: ocena
+    attributes:
+      label: "Wniosek osoby zgłaszającej"
+      options:
+        - "W ustalonej tolerancji"
+        - "Poza ustaloną tolerancją"
+        - "Brak rozstrzygnięcia"
+    validations:
+      required: true
