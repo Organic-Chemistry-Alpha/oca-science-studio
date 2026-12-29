@@ -1,0 +1,23 @@
+PASS  administrator capabilities
+PASS  active local installation
+PASS  subdirectory URL
+PASS  shortcode and dynamic block registered
+PASS  shortcode + direct link and frame
+PASS  Polish library block
+PASS  unknown ID warning
+PASS  clamp height and suppress invalid values
+PASS  all 36,928 CSV IDs accepted by the embed code
+PASS  dashboard forms and nonce
+PASS  Polish dashboard
+PASS  visitor cannot configure
+PASS  operation allowlist
+PASS  draft with dynamic block and idempotence
+PASS  reject wrong archive and retain active target
+PASS  local option rejects URL
+PASS  exclusive installer lock
+PASS  reject insecure, ambiguous or non-directory remote targets
+PASS  WordPress file modification policy
+PASS  external host is explicitly unaudited
+PASS  unexpected file blocks rollback without changing active target
+PASS  restore audited local installation
+TOTAL 22

@@ -1,0 +1,282 @@
+{
+  "version": "1.2.0-rc.1",
+  "data_version": "1.1.0-rc.1",
+  "archive": "OCA-Studio-PWA.zip",
+  "bytes": 694309645,
+  "sha256": "300c3f916e9dcf4dfcb0f6416a08a06d9a255319fb3238c8332551a6fdbb8e9c",
+  "runtime_files": 2514,
+  "static_module_assets": [
+    {
+      "directory": "oca-accessibility",
+      "files": 2,
+      "bytes": 49453
+    },
+    {
+      "directory": "oca-action-legend",
+      "files": 2,
+      "bytes": 27314
+    },
+    {
+      "directory": "oca-amines-canvas",
+      "files": 6,
+      "bytes": 137886
+    },
+    {
+      "directory": "oca-aromatic-bromination",
+      "files": 57,
+      "bytes": 21381812
+    },
+    {
+      "directory": "oca-aryl-bromination",
+      "files": 9,
+      "bytes": 43184992
+    },
+    {
+      "directory": "oca-aryl-iodination",
+      "files": 8,
+      "bytes": 27733253
+    },
+    {
+      "directory": "oca-atlas-books",
+      "files": 9,
+      "bytes": 17379532
+    },
+    {
+      "directory": "oca-brain-studio",
+      "files": 4,
+      "bytes": 8480760
+    },
+    {
+      "directory": "oca-c2-complete",
+      "files": 1,
+      "bytes": 371287
+    },
+    {
+      "directory": "oca-c2-evidence",
+      "files": 2,
+      "bytes": 79867
+    },
+    {
+      "directory": "oca-c2p-canvas",
+      "files": 2,
+      "bytes": 78828
+    },
+    {
+      "directory": "oca-catalog-bridge",
+      "files": 2,
+      "bytes": 67691
+    },
+    {
+      "directory": "oca-catalogue-gold",
+      "files": 2,
+      "bytes": 11054
+    },
+    {
+      "directory": "oca-component-atlas",
+      "files": 14,
+      "bytes": 530397
+    },
+    {
+      "directory": "oca-enantiomer-resolution",
+      "files": 24,
+      "bytes": 91552480
+    },
+    {
+      "directory": "oca-esp-canvas",
+      "files": 2,
+      "bytes": 18766
+    },
+    {
+      "directory": "oca-evidence-overlap",
+      "files": 5,
+      "bytes": 222109
+    },
+    {
+      "directory": "oca-flag-canvas",
+      "files": 3,
+      "bytes": 13148
+    },
+    {
+      "directory": "oca-fmri",
+      "files": 7,
+      "bytes": 4311969
+    },
+    {
+      "directory": "oca-geometry-filter",
+      "files": 5,
+      "bytes": 170536
+    },
+    {
+      "directory": "oca-gold-back-to-top",
+      "files": 2,
+      "bytes": 8821
+    },
+    {
+      "directory": "oca-koei-science",
+      "files": 2,
+      "bytes": 5700084
+    },
+    {
+      "directory": "oca-krystalizacja",
+      "files": 18,
+      "bytes": 16677590
+    },
+    {
+      "directory": "oca-legal-references",
+      "files": 16,
+      "bytes": 588592
+    },
+    {
+      "directory": "oca-legal-toggle",
+      "files": 6,
+      "bytes": 213565
+    },
+    {
+      "directory": "oca-oh-reduction",
+      "files": 14,
+      "bytes": 6620449
+    },
+    {
+      "directory": "oca-otwarta-proba",
+      "files": 1,
+      "bytes": 5118
+    },
+    {
+      "directory": "oca-patronite",
+      "files": 8,
+      "bytes": 138096
+    },
+    {
+      "directory": "oca-polish-schedules",
+      "files": 8,
+      "bytes": 226854
+    },
+    {
+      "directory": "oca-precursors",
+      "files": 2,
+      "bytes": 26859
+    },
+    {
+      "directory": "oca-redukcja",
+      "files": 23,
+      "bytes": 67238764
+    },
+    {
+      "directory": "oca-replication-download",
+      "files": 2,
+      "bytes": 10115
+    },
+    {
+      "directory": "oca-science-atlas",
+      "files": 9,
+      "bytes": 316398
+    },
+    {
+      "directory": "oca-science-descriptions",
+      "files": 2,
+      "bytes": 10192
+    },
+    {
+      "directory": "oca-science-details",
+      "files": 2,
+      "bytes": 84952
+    },
+    {
+      "directory": "oca-science-films",
+      "files": 222,
+      "bytes": 79825975
+    },
+    {
+      "directory": "oca-science-flow",
+      "files": 10,
+      "bytes": 679838
+    },
+    {
+      "directory": "oca-science-fullscreen",
+      "files": 3,
+      "bytes": 19735
+    },
+    {
+      "directory": "oca-science-languages",
+      "files": 549,
+      "bytes": 7006906
+    },
+    {
+      "directory": "oca-science-names",
+      "files": 5,
+      "bytes": 527870
+    },
+    {
+      "directory": "oca-science-profiles",
+      "files": 43,
+      "bytes": 13254955
+    },
+    {
+      "directory": "oca-science-register",
+      "files": 11,
+      "bytes": 333944
+    },
+    {
+      "directory": "oca-science-rotation",
+      "files": 7,
+      "bytes": 265697
+    },
+    {
+      "directory": "oca-science-studio",
+      "files": 84,
+      "bytes": 12915800
+    },
+    {
+      "directory": "oca-science-tile-motion",
+      "files": 29,
+      "bytes": 12801314
+    },
+    {
+      "directory": "oca-sekcja-naukowa",
+      "files": 17,
+      "bytes": 50539956
+    },
+    {
+      "directory": "oca-shared-brand",
+      "files": 2,
+      "bytes": 9156
+    },
+    {
+      "directory": "oca-studio-filmy",
+      "files": 1,
+      "bytes": 5720
+    },
+    {
+      "directory": "oca-studio-sync",
+      "files": 7,
+      "bytes": 174320
+    },
+    {
+      "directory": "oca-substance-studio",
+      "files": 4,
+      "bytes": 125121
+    },
+    {
+      "directory": "oca-view-banners",
+      "files": 4,
+      "bytes": 248128
+    }
+  ],
+  "data_directories": [
+    "am",
+    "c2",
+    "components",
+    "esp",
+    "maps",
+    "reg",
+    "ui",
+    "visual"
+  ],
+  "overlay_files": [
+    "index.html",
+    "embed.js",
+    "audit.json",
+    "precache.json"
+  ],
+  "precache_file_sha256": "044f9f2cdc197b93255be45533f6b4610cd39438eb273c28f5f6cddcc779fc7d"
+}
