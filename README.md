@@ -1,8 +1,24 @@
 # OCA Science Studio
 
+**[▶ Uruchom Canvas po polsku](https://organic-chemistry-alpha.github.io/oca-science-studio/)** · **[▶ Launch Canvas in English](https://organic-chemistry-alpha.github.io/oca-science-studio/#en)**
+
 <p align="center">
-  <a href="https://organicchemistryalpha.com/sekcja-naukowa/?oca_lang=pl" title="Otwórz sekcję naukową OCA po polsku"><img src="./oca-science-pl.gif" width="100%" alt="Sekcja naukowa OCA po polsku – zobacz atlas, modele i pracownie"></a>
-  <a href="https://organicchemistryalpha.com/sekcja-naukowa/?oca_lang=en" title="Open the OCA science section in English"><img src="./oca-science-en.gif" width="100%" alt="OCA science section in English – explore the atlas, models and interactive labs"></a>
+  <a href="https://organicchemistryalpha.com/sekcja-naukowa/?oca_lang=pl" title="Otwórz sekcję naukową OCA po polsku">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./banery/oca-07-pl.jpg">
+      <source media="(max-width: 640px)" type="image/avif" srcset="./banery/oca-mobile-pl.avif">
+      <source media="(min-width: 640px)" type="image/avif" srcset="./banery/oca-wide-pl.avif">
+      <img src="./oca-science-pl.gif" width="100%" alt="Sekcja naukowa OCA po polsku – atlas mózgu, porównanie cząsteczek i modele 3D">
+    </picture>
+  </a>
+  <a href="https://organicchemistryalpha.com/sekcja-naukowa/?oca_lang=en" title="Open the OCA science section in English">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./banery/oca-07-en.jpg">
+      <source media="(max-width: 640px)" type="image/avif" srcset="./banery/oca-mobile-en.avif">
+      <source media="(min-width: 640px)" type="image/avif" srcset="./banery/oca-wide-en.avif">
+      <img src="./oca-science-en.gif" width="100%" alt="OCA science section in English – brain atlas, molecular comparisons and 3D models">
+    </picture>
+  </a>
 </p>
 
 **[Wybierz jeden z 30 tematów · Browse all 30 topics](./banery/README.md)** · [Spis PL/EN · Topic index](./banery/TEMATY.md)
