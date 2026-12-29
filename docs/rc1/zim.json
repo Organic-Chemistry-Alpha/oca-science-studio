@@ -1,0 +1,50 @@
+{
+  "filename": "OCA-Studio.zim",
+  "zim_bytes": 769347586,
+  "source_bytes": 1182992274,
+  "sha256": "83ff5b91580bc7b67aa93f0be163a5dea69d37be17558689b8211dbb0d6fb080",
+  "libzim": {
+    "libzim": "9.8.2",
+    "libzstd": "1.5.7",
+    "liblzma": "5.2.6",
+    "libxapian": "1.4.23",
+    "libicu": "73.2.0"
+  },
+  "illustration_48px": true,
+  "main": "cards/index.html",
+  "web_files": 2513,
+  "omitted": [],
+  "source_entries_matched_sha256": 40321,
+  "archive_entries": 40321,
+  "articles": 37843,
+  "title_index": true,
+  "fulltext_index": true,
+  "checksum_verified": true,
+  "probe": "destylowana",
+  "probe_top_paths": [
+    "cards/REG-5635.html"
+  ],
+  "static": {
+    "cards": 36928,
+    "listing_pages": 878,
+    "sources": {
+      "Baza": 500,
+      "KOEI": 336,
+      "Profile M": 304,
+      "C2–N": 15500,
+      "AM": 16958,
+      "Rejestr": 3330
+    },
+    "features": {
+      "opisy": 33598,
+      "wzor_2d": 35781,
+      "miniatury_mep_3d": 1120,
+      "geometrie_bezposrednie": 35462,
+      "brak_geometrii_atlasu": 20,
+      "karty_skladnikow": 1446,
+      "esp": 99,
+      "rysunek_skladnika": 1127,
+      "dodatkowy_rysunek": 39
+    }
+  }
+}

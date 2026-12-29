@@ -1,0 +1,16 @@
+{
+  "Go": "go version go1.24.4 linux/amd64",
+  "NSIS": "v3.11-1",
+  "dpkg": "Debian 'dpkg-deb' package archive backend version 1.22.22 (amd64).",
+  "cpio": "cpio (GNU cpio) 2.15",
+  "gzip": "gzip 1.13",
+  "Android_aapt2": "Android Asset Packaging Tool (aapt) 2.19-11948202",
+  "JDK": "openjdk 21.0.13.1 2026-11-17",
+  "binutils": "GNU windres (GNU Binutils) 2.44",
+  "bsdtar": "bsdtar 3.7.4 - libarchive 3.7.4 zlib/1.3.1 liblzma/5.8.1 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7",
+  "Python": "3.12.16",
+  "Playwright": "1.62.0",
+  "build_target": "Linux x86_64",
+  "Android_SDK": "35",
+  "libzim_python": "4.1.0"
+}

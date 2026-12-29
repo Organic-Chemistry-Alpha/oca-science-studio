@@ -1,0 +1,100 @@
+{
+  "release": "1.1.0-rc.1",
+  "source_files": 2513,
+  "source_bytes": 780899981,
+  "source_tree_sha256": "ad9c64508ea4699bb60a45c6273b878d7cad946a5e9a702b6b075f78557ed23a",
+  "unique_card_ids": 36928,
+  "artifacts": {
+    "OCA-Studio-PWA.zip": {
+      "bytes": 694309645,
+      "sha256": "300c3f916e9dcf4dfcb0f6416a08a06d9a255319fb3238c8332551a6fdbb8e9c",
+      "signing": "n/a",
+      "checks": [
+        "zip_integrity",
+        "source_bytes_matched",
+        "manifest_validation"
+      ]
+    },
+    "OCA-Windows-x64.exe": {
+      "bytes": 697362160,
+      "sha256": "0fb57e3ab81b227f1bb1b1f7a6e95b0b722d21a3cc158ae4dcbea7ce6fac1863",
+      "signing": "unsigned",
+      "checks": [
+        "extracted_payload_matches_pwa",
+        "launcher_architecture_and_embedded_archive_digest",
+        "extracted_launcher_matches_compiled"
+      ]
+    },
+    "OCA-macOS.pkg": {
+      "bytes": 691040110,
+      "sha256": "736418292751a50377df97b3aa1ce76095bb0ad9b39a200622b0c0658561903e",
+      "signing": "unsigned",
+      "checks": [
+        "extracted_payload_matches_pwa",
+        "launcher_architecture_and_embedded_archive_digest",
+        "xar_extraction",
+        "bom_present"
+      ]
+    },
+    "oca-studio-amd64.deb": {
+      "bytes": 688410764,
+      "sha256": "6ad1949ee8a7f708c8e2b9e19b90c8088a7ab37712d73ac9014bb14c817c6901",
+      "signing": "unsigned",
+      "checks": [
+        "extracted_payload_matches_pwa",
+        "launcher_architecture_and_embedded_archive_digest"
+      ]
+    },
+    "OCA-Linux-x64.run": {
+      "bytes": 688410639,
+      "sha256": "da6517e36dd32e721c3724c69d602cb86d07999b5918a8629954933f655a3d8c",
+      "signing": "unsigned",
+      "checks": [
+        "extracted_payload_matches_pwa",
+        "launcher_architecture_and_embedded_archive_digest",
+        "linux_x86_64_user_install",
+        "archive_verify",
+        "launcher_browser_search",
+        "mp4_range_206",
+        "controlled_stop",
+        "uninstall_preserves_user_file"
+      ]
+    },
+    "OCA-Android.apk": {
+      "bytes": 690495536,
+      "sha256": "351a1f3d2cd6f659429fdbb2ee6ddb80636970079aa1d85a1a1249577ee28ac7",
+      "signing": "test_certificate_v2_v3",
+      "checks": [
+        "zipalign",
+        "signature_verification",
+        "source_bytes_matched",
+        "26_jvm_route_tests",
+        "chromium_export_and_document_replacement",
+        "chromium_two_entry_project_roundtrip"
+      ]
+    },
+    "OCA-Studio.zim": {
+      "bytes": 769347586,
+      "sha256": "83ff5b91580bc7b67aa93f0be163a5dea69d37be17558689b8211dbb0d6fb080",
+      "signing": "n/a",
+      "checks": [
+        "libzim_checksum",
+        "article_content_hashes",
+        "linked_static_ids",
+        "static_links",
+        "chromium_reader_prefix_simulation"
+      ]
+    }
+  },
+  "limitations": {
+    "publisher_signature": false,
+    "apple_notarization": false,
+    "windows_runtime": false,
+    "macos_runtime": false,
+    "physical_android": false,
+    "physical_ios": false,
+    "all_cards_manually_verified": false,
+    "science_revalidated": false,
+    "other_platform_guarantees": false
+  }
+}

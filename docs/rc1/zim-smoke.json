@@ -1,0 +1,34 @@
+{
+  "engine": "Chromium + libzim, simulated reader prefix",
+  "search_rank_top30": {
+    "destylowana": 1,
+    "BBCUJCASNWYNCR-GQCTYLIASA-N": 1,
+    "AM01-001": 2,
+    "C2AX-310": 2,
+    "REG-1876": 1
+  },
+  "chromium": "141.0.7390.0",
+  "static_samples": [
+    "index",
+    "B01",
+    "AM01-001",
+    "C2AX-310",
+    "REG-5635",
+    "REG-0028",
+    "REG-1876",
+    "R05",
+    "Z01"
+  ],
+  "widths": [
+    390,
+    1240
+  ],
+  "static_js": false,
+  "static_requests_served": 48,
+  "unresolved_static_urls": 0,
+  "interactive_title": "OCA Science Studio · 36 928",
+  "interactive_main": 1,
+  "interactive_traffic": 159,
+  "unresolved_interactive_urls": [],
+  "js_errors": []
+}

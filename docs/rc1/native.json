@@ -1,0 +1,11 @@
+{
+  "windows": "PE32+ x86_64 GUI",
+  "linux": "ELF64 x86_64",
+  "macOS": [
+    "x86_64",
+    "arm64"
+  ],
+  "macOS_min_declared": "12.0",
+  "matched_archive_sha256": "300c3f916e9dcf4dfcb0f6416a08a06d9a255319fb3238c8332551a6fdbb8e9c",
+  "foreign_runtime_tests": false
+}
