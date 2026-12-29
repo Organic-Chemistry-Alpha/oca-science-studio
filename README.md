@@ -5,6 +5,8 @@
   <a href="https://organicchemistryalpha.com/sekcja-naukowa/?oca_lang=en" title="Open the OCA science section in English"><img src="./oca-science-en.gif" width="100%" alt="OCA science section in English – explore the atlas, models and interactive labs"></a>
 </p>
 
+**[Wybierz jeden z 30 tematów · Browse all 30 topics](./banery/README.md)** · [Spis PL/EN · Topic index](./banery/TEMATY.md)
+
 **[Otwórz Otwartą próbę](https://organicchemistryalpha.com/oca-otwarta-proba/)** · [Druga witryna](https://lidocaineshop.com/oca-otwarta-proba/) · [Wersja offline](https://organicchemistryalpha.com/oca-otwarta-proba/?pobierz=html) · [Przewodnik PDF](https://organicchemistryalpha.com/oca-otwarta-proba/?pobierz=pdf)
 
 **Na ekranie widać trzy atomy w jednej linii. Czy taki obraz wystarczy, żeby rozpoznać kształt cząsteczki?**
