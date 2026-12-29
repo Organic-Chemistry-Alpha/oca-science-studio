@@ -132,3 +132,73 @@ W przeglądarce dołącz na końcu adresu lokalnego pliku fragment z numerem pr�
 Rodzaj źródła oraz stopień przybliżenia to dwie odrębne cechy. Na przykład w GEO-01 punkty są poglądowe, a kąty oblicza skrypt. Na stronie REG-5635 mapa potencjału z ładunków Gasteigera jest przybliżeniem. Nie porównuj kolorów map bez kontroli skali i metody.
 
 [Zasady wykorzystania materiałów](docs/prawa.md) · [Otwarty wpis premierowy](https://patronite.pl/post/109057/30-czasteczek-30-pytan-obejrzyj-nowa-serie-oca-science-studio)
+
+---
+
+## Koszt odtworzenia OCA Science Studio / Rebuild cost
+
+**PL** · Ile kosztowałoby zlecenie profesjonalnej firmie budowy Studio od podstaw? Wariant bazowy obejmuje **14 574 godziny** pracy, w tym **1 564 godziny** na wszystkie dziewięć pakietów i wdrożenia. Jeśli zamawiający dostarcza działającą aplikację i dane, wystarczy budżet na pakiety i wdrożenia.
+
+**EN** · What would it cost to hire a professional firm to rebuild Studio from scratch? The base estimate is **14,574 hours**, including **1,564 hours** for all nine packages and deployments. If the client supplies a working application and its data, only the packaging and deployment budget applies.
+
+### Wariant bazowy netto / Base estimate before tax
+
+| Kraj / Country | 9 pakietów z wdrożeniami / 9 packages with deployment | Całe Studio z wdrożeniami / Full Studio rebuild with deployment |
+|:---|---:|---:|
+| Polska / Poland | **391 000 PLN** | **3 643 500 PLN** |
+| Niemcy / Germany | **211 140 EUR** | **1 967 490 EUR** |
+| USA | **273 700 USD** | **2 550 450 USD** |
+
+- **1.1 RC1** · Windows EXE, macOS PKG, Linux DEB, Linux RUN, Android APK, iOS PWA (HTTPS), Kiwix ZIM.
+- **1.2 RC1** · Jedna witryna WordPress i jedno forum, wspólny instalator danych, dwa kafelki oraz publikacja PL/EN w serwisach GitHub i Patronite.<br>
+  One WordPress site and one forum, a shared data installer, two store tiles and bilingual publication on GitHub and Patronite.
+
+**PL** · Wspólną aplikację, katalog 36 928 kart, wizualizacje 2D, 3D, MEP i ESP, pracownie, trzy atlasy PDF i materiały edukacyjne liczymy raz. Każdy wiersz to alternatywny budżet dla firmy z danego kraju.
+
+**EN** · The shared application, 36,928 records, 2D, 3D, MEP and ESP visualisations, labs, three PDF atlases and educational materials are counted once. Each row represents a separate local contracting option.
+
+<details>
+<summary><strong>Podział kosztów, warianty i stawki / Breakdown, scenarios and rates</strong></summary>
+
+**Podział wariantu bazowego / Base case breakdown**
+
+| Zakres / Scope | h | PL · PLN | DE · EUR | USA · USD |
+|:---|---:|---:|---:|---:|
+| Aplikacja i materiały / Application and content | 13 010 | 3 252 500 | 1 756 350 | 2 276 750 |
+| 7 formatów / 7 formats · [1.1 RC1](https://github.com/Organic-Chemistry-Alpha/oca-science-studio/releases/tag/v1.1.0-rc.1) | 860 | 215 000 | 116 100 | 150 500 |
+| WordPress + fora / forums · [1.2 RC1](https://github.com/Organic-Chemistry-Alpha/oca-science-studio/releases/tag/v1.2.0-rc.1) | 704 | 176 000 | 95 040 | 123 200 |
+| **Całość od podstaw / Full rebuild** | **14 574** | **3 643 500** | **1 967 490** | **2 550 450** |
+
+| Pakiety i wdrożenia / Packages and deployments | h | PLN | EUR | USD |
+|:---|---:|---:|---:|---:|
+| Niski / Low | 900 | 180 000 | 117 000 | 126 000 |
+| **Bazowy / Base** | **1 564** | **391 000** | **211 140** | **273 700** |
+| Wysoki / High | 2 580 | 774 000 | 464 400 | 541 800 |
+
+| Całość z wdrożeniami / Full rebuild including deployments | h | PLN | EUR | USD |
+|:---|---:|---:|---:|---:|
+| Niski / Low | 7 670 | 1 534 000 | 997 100 | 1 073 800 |
+| **Bazowy / Base** | **14 574** | **3 643 500** | **1 967 490** | **2 550 450** |
+| Wysoki / High | 25 160 | 7 548 000 | 4 528 800 | 5 283 600 |
+
+**PL** · Koszt to liczba roboczogodzin pomnożona przez stawkę wykonawcy. Warianty zmieniają jednocześnie nakład pracy i stawkę. Dużą część niepewności stanowi weryfikacja kart. Dodatkowa minuta na każdą kartę oznacza około 615 godzin pracy.
+
+**EN** · Cost equals person-hours multiplied by the contractor’s hourly rate. The scenarios vary both effort and rates. Record review is a major source of uncertainty. One extra minute per record adds about 615 hours.
+
+| Stawki za godzinę / Hourly rates | Niski / Low | Bazowy / Base | Wysoki / High |
+|:---|---:|---:|---:|
+| Polska / Poland · PLN | 200 | 250 | 300 |
+| Niemcy / Germany · EUR | 130 | 135 | 180 |
+| USA · USD | 140 | 175 | 210 |
+
+[Cenniki odniesienia / Rate benchmarks](docs/integrations/Wycena-PL.md#publiczne-cenniki-wykorzystane-do-modelu) · [Wilda Software](https://wildasoftware.pl/cennik) · [Montastec](https://montastec.de/preisliste-dienstleistungen/) · [ambarics](https://ambarics.com/wp-content/uploads/2026/02/Preisliste_2026.01_short_Homepage.pdf#page=2) · [Taliferro Group](https://taliferro.com/assets/files/taliferro-group-pricing.pdf#page=7)
+
+</details>
+
+**PL** · Szacunek z 29.12.2026 zakłada dostęp do bibliotek i danych referencyjnych z prawem użycia. Obejmuje przygotowanie podpisów i testy urządzeń jako planowane prace. Poza zakresem pozostają podatki, zakup praw i certyfikatów, hosting, utrzymanie, natywna aplikacja iOS, pełne obliczenia DFT oraz niezależna replikacja. Kwoty służą planowaniu budżetu. Nie określają ceny sprzedaży ani wartości firmy.
+
+**EN** · The estimate dated 29 December 2026 assumes access to libraries and rights-cleared reference data. It budgets for signing and device tests as planned work. Taxes, rights and certificate purchases, hosting, maintenance, a native iOS app, full DFT calculations and independent replication are excluded. The figures are planning estimates, with no sale price or company valuation implied.
+
+[**Kosztorys PL**](docs/integrations/Wycena-PL.md) · [**Detailed estimate EN**](docs/integrations/Estimate-EN.md) · [**Pobierz kalkulator / Download calculator**](https://github.com/Organic-Chemistry-Alpha/oca-science-studio/releases/download/v1.2.0-rc.1/OCA-Web-Costs.html)
+
+[Osobne zestawienie 13 repozytoriów OCA, w tym Studio / Separate comparison of all 13 OCA repositories, including Studio](https://patronite.pl/post/109089/13-bezplatnych-repozytoriow-oca-13-free-repositories-plen)
